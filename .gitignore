@@ -1,0 +1,7 @@
+.venv/
+outputs/
+outputs_colab_malware_trojan/
+outputs_colab_malware_trojan.zip
+__pycache__/
+*.pyc
+.pytest_cache/
